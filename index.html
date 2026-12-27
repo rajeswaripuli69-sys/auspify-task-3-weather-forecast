@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Check current weather and forecasts for cities worldwide.">
+  <title>WeatherNow | Live Weather Forecast</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>☀️ WeatherNow</h1>
+    <p>Your weather, your world.</p>
+  </header>
+
+  <main class="container">
+
+    <section class="search-section">
+      <h2>Discover Your Weather</h2>
+
+      <form id="searchForm">
+        <input
+          type="text"
+          id="cityInput"
+          placeholder="Enter city name..."
+          aria-label="City name"
+          required
+        >
+        <button type="submit" id="searchBtn">
+          Search
+        </button>
+      </form>
+    </section>
+
+    <p id="message" role="status">
+      Search for a city to see its weather.
+    </p>
+
+    <section id="weatherSection" hidden>
+
+      <div class="current-weather">
+        <h2 id="cityName">City</h2>
+        <p id="weatherDescription">Weather condition</p>
+
+        <div class="temperature">
+          <span id="weatherIcon">🌤️</span>
+          <span id="temperature">--°C</span>
+        </div>
+
+        <p id="feelsLike">Feels like --°C</p>
+
+        <div class="weather-details">
+          <div class="detail-card">
+            <span>💧</span>
+            <p>Humidity</p>
+            <strong id="humidity">--%</strong>
+          </div>
+
+          <div class="detail-card">
+            <span>🌬️</span>
+            <p>Wind Speed</p>
+            <strong id="windSpeed">-- km/h</strong>
+          </div>
+
+          <div class="detail-card">
+            <span>🌧️</span>
+            <p>Precipitation</p>
+            <strong id="precipitation">-- mm</strong>
+          </div>
+        </div>
+      </div>
+
+      <section class="forecast-section">
+        <h2>7-Day Forecast</h2>
+        <div id="forecastList" class="forecast-list"></div>
+      </section>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Weather data provided by Open-Meteo.</p>
+    <p>Built with HTML, CSS and JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
